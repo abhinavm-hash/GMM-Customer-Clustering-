@@ -1,0 +1,5 @@
+segment,age,annual_income_k,spending_score,purchase_frequency_month,avg_basket_value,online_ratio,discount_sensitivity,category_diversity,recency_days,loyalty_years
+Budget Hunters,35.12,47.52,37.19,6.06,41.73,0.52,0.84,4.11,16.3,2.62
+Digital Explorers,28.53,78.23,65.91,11.17,78.1,0.87,0.44,8.9,5.32,1.93
+Occasional Shoppers,46.76,70.11,23.1,1.73,60.34,0.31,0.37,2.69,63.75,3.71
+Premium Loyalists,40.87,122.76,80.41,8.69,137.28,0.44,0.28,6.99,9.0,6.02
